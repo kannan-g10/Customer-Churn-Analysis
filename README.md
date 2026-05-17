@@ -24,17 +24,17 @@ The analysis utilizes the structured **Telco Customer Churn dataset**, containin
 * **🧮 Analytics Engine:** Advanced DAX (Data Analysis Expressions) for calculated measures (Churn Rate %, Total Churn, At-Risk Revenue, and Lifespan Value).
 
 ## 🖥️ Dashboard Preview
-* ** Home Page:**
+* **Home Page:**
 
   <img width="2614" height="1526" alt="image" src="https://github.com/user-attachments/assets/d6c24158-f6c5-4103-88e5-fd9aa98ed0c7" />
 
 ---
-* ** Summary Page:**
+* **Summary Page:**
 
   <img width="2644" height="1538" alt="image" src="https://github.com/user-attachments/assets/55257aa2-0fc7-4fc7-b996-fa7cbbd68091" />
 
 ---
-* ** Q&A Page:**
+* **Q&A Page:**
   <img width="2540" height="1182" alt="image" src="https://github.com/user-attachments/assets/0d07c5b9-7ca7-41bc-a93c-607bf9c8ed1b" />
 
 ---
